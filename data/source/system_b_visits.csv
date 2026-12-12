@@ -1,0 +1,520 @@
+visit_id,employee_ref,last_name,first_name,birth_date,company,visit_date,visit_type,doctor,result
+V50435,001272,Rossi,Ahmet,1966-02-11,Isar Bau AG,2025-12-24,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50264,001169,Wolf,René,1992-09-13,Alpen Pharma GmbH,2025-11-08,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50440,001275,Rossi,René,1977-01-15,Isar Bau AG,2022-11-23,Eignungsuntersuchung,Dr. med. Claire Vogt,befristet keine Bedenken
+V50418,001261,Krüger,Jürgen,1970-08-12,Isar Bau AG,2026-04-08,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50058,001038,Peters,Ahmet,1977-11-22,Brauerei Ostend KG,2024-11-22,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50097,001061,Kaiser,Felix,1969-04-01,Medtech Garching GmbH,2022-09-17,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50044,,Herrmann,Lea,1973-11-21,Stadtwerke Freising,2025-12-07,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50192,001122,Lehmann,Claudia,1985-10-25,Alpen Pharma GmbH,2022-07-28,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50345,001211,Weber,Christian,1974-05-03,Stadtwerke Freising,2023-09-03,Wunschvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50155,001092,Weber,Lisa,1972-07-08,Alpen Pharma GmbH,2024-01-08,Pflichtvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50352,001216,Hartmann,Lena,1992-10-22,Brauerei Ostend KG,2025-06-30,PFLICHTVORSORGE,Dr. med. Claire Vogt,keine Bedenken
+V50215,001138,Schröder,René,1988-06-16,Medtech Garching GmbH,2025-04-28,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50002,001002,Lang,Frank,1965-11-25,Stadtwerke Freising,2022-02-02,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50251,001161,Martin,Marie,2005-12-30,Medtech Garching GmbH,2024-03-15,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50317,001196,Öztürk,Ahmet,1991-05-19,Bayern Logistik GmbH,2023-08-29,Wunschvorsorge,Dr. med. Hakan Demir,Bedenken
+V50250,001161,Martin,Marie,2005-12-30,Medtech Garching GmbH,2023-09-02,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50010,001007,Lange,Stefan,1978-02-07,Alpen Pharma GmbH,2023-12-30,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50110,001067,Jung,Tim,1997-02-04,Brauerei Ostend KG,2026-05-25,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50447,001280,Weber,Sarah,1999-07-14,Brauerei Ostend KG,2026-01-22,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50416,001260,Schulze,Elif,1962-10-26,Alpen Pharma GmbH,2025-10-09,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50029,001022,Herrmann,Anna,1992-07-07,Medtech Garching GmbH,2026-09-20,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50259,001165,Wagner,Monika,2002-11-03,Brauerei Ostend KG,2023-06-24,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50222,001144,Hahn,Jörg,1998-11-06,Alpen Pharma GmbH,2022-05-02,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50078,001050,Huber,Andreas,1980-10-21,Medtech Garching GmbH,2022-01-20,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50398,001250,Krause,Sven,1991-03-29,Isar Bau AG,2026-01-06,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50269,001171,Popescu,Anna,1964-01-24,Alpen Pharma GmbH,2024-06-10,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50371,001233,Vogel,Christian,1996-04-12,Alpen Pharma GmbH,2025-06-27,wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50465,001290,Schulze,Fatma,1998-07-30,Stadtwerke Freising,,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50366,001226,Lange,Ahmet,1982-05-08,Alpen Pharma GmbH,2026-01-21,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50499,001313,Maier,Sabine,1996-07-02,Brauerei Ostend KG,2024-07-20,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50476,001298,Schneider,Elif,1989-07-31,Brauerei Ostend KG,2025-09-04,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50479,001299,Weber,Jörg,1990-08-07,Brauerei Ostend KG,2023-09-19,Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50201,001128,Wagner,Anna,1987-10-02,Alpen Pharma GmbH,2023-07-28,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50291,001184,Schneider,Andrea,1978-05-14,Medtech Garching GmbH,2025-03-10,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50164,001100,Schmitt,Sven,1987-04-26,Medtech Garching GmbH,2026-07-06,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50101,001062,Herrmann,Anna,1967-01-07,Bayern Logistik GmbH,2025-07-21,Pflichtvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50249,001161,Martin,Marie,2005-12-30,Medtech Garching GmbH,2025-02-08,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50127,001074,Schmitz,Jülide,1984-12-10,Bayern Logistik GmbH,2026-03-13,Angebotsvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50024,001018,Jung,Frank,1986-03-06,Alpen Pharma GmbH,2022-10-26,Pflichtvorsorge,Dr. med. Petra Lindner,Bedenken
+V50395,001249,Weber,Chloé,2000-10-07,Bayern Logistik GmbH,2023-11-30,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50386,001243,Wolf,Stefan,1968-07-27,Alpen Pharma GmbH,2022-06-03,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50470,001294,Schmid,Jürgen,1978-06-24,Stadtwerke Freising,2024-04-25,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50433,001271,Schwarz,Andreas,1996-03-25,Isar Bau AG,2023-07-26,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50169,001104,Klein,Chloé,1965-01-29,Medtech Garching GmbH,2026-02-09,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50288,001183,Popescu,René,1990-12-29,Bayern Logistik GmbH,2026-11-12,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50313,001195,Lange,Klaus,1978-08-23,Medtech Garching GmbH,2023-10-28,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50063,001041,Schulz,Sabine,1970-03-26,Alpen Pharma GmbH,2023-03-16,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50324,001200,Meyer,Zoë,1971-07-08,Medtech Garching GmbH,2025-10-24,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50510,001319,Schulze,René,1969-07-25,Stadtwerke Freising,2025-04-24,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50163,001100,Schmitt,Sven,1987-04-26,Medtech Garching GmbH,2025-10-10,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50171,001105,Wolf,Jan,1999-08-24,Bayern Logistik GmbH,2025-07-26,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50370,001232,Schmitt,Björn,1964-06-16,Bayern Logistik GmbH,2025-09-20,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50031,001024,Meier,Thomas,2004-10-14,Medtech Garching GmbH,2025-11-24,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50154,001091,Vogel,Monika,1983-09-27,Medtech Garching GmbH,2025-12-29,Pflichtvorsorge,Dr. med. Hakan Demir,Bedenken
+V50467,001291,Hahn,René,1970-07-29,Alpen Pharma GmbH,2022-01-23,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50126,001073,Schneider,Sarah,1988-10-05,Brauerei Ostend KG,2024-06-20,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50458,001286,Schulz,Laura,1977-10-21,Stadtwerke Freising,2024-03-05,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50049,001033,Krüger,Thomas,1988-05-22,Stadtwerke Freising,2024-08-06,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50187,001120,Scholz,Jürgen,1990-12-22,Medtech Garching GmbH,2026-09-08,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50216,001139,Köhler,Lukas,1991-01-19,Isar Bau AG,2022-02-27,,Dr. med. Claire Vogt,befristet keine Bedenken
+V50079,001051,Richter,Zoë,1994-02-16,Alpen Pharma GmbH,2025-02-24,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50474,001297,Mayer,Sabine,1969-06-23,Medtech Garching GmbH,2023-05-29,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50064,001041,Schulz,Sabine,1970-03-26,Alpen Pharma GmbH,2025-03-28,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50232,001148,Scholz,Ursula,1974-12-06,Medtech Garching GmbH,2024-03-12,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50316,001196,Öztürk,Ahmet,1991-05-19,Bayern Logistik GmbH,2022-10-14,Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50053,001036,Neumann,Jörg,1983-10-11,Isar Bau AG,2023-12-15,Eignungsuntersuchung,Dr. med. Petra Lindner,Bedenken
+V50501,001315,Vogel,Christian,1981-05-29,Stadtwerke Freising,2025-03-31,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50298,001188,Hoffmann,Lukas,2000-08-01,Medtech Garching GmbH,2023-12-18,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50297,001188,Hoffmann,Lukas,2000-08-01,Medtech Garching GmbH,2022-12-30,Eignungsuntersuchung,Dr. med. Claire Vogt,befristet keine Bedenken
+V50012,001008,Weiß,Klaus,1986-01-20,Bayern Logistik GmbH,2026-06-23,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50139,001079,Lang,Lea,1989-08-11,Stadtwerke Freising,2024-03-03,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50109,001066,Wolf,Markus,2005-10-16,Isar Bau AG,2025-10-29,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50329,001203,Yilmaz,Björn,1962-02-16,Alpen Pharma GmbH,2024-10-21,Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50173,001106,Lehmann,Jörg,1967-02-18,Stadtwerke Freising,2024-12-21,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50107,001064,Schneider,Jonas,1978-05-11,Bayern Logistik GmbH,2024-10-10,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50457,001286,Schulz,Laura,1977-10-21,Stadtwerke Freising,2022-05-25,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50140,001080,Zimmermann,Jonas,1971-06-06,Brauerei Ostend KG,2022-12-20,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50466,001291,Hahn,René,1970-07-29,Alpen Pharma GmbH,2023-08-28,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50172,001106,Lehmann,Jörg,1967-02-18,Stadtwerke Freising,2024-02-10,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50150,001087,Fischer,Claudia,1973-03-06,Bayern Logistik GmbH,2022-10-09,Pflichtvorsorge,Dr. med. Petra Lindner,Bedenken
+V50210,001136,Werner,Klaus,1992-12-03,Stadtwerke Freising,2022-04-30,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50076,001049,Lang,Lukas,1980-02-11,Bayern Logistik GmbH,2024-09-29,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50023,001017,Schmitt,Chloé,1982-08-01,Isar Bau AG,2022-10-12,Kontrolle,Dr. med. Hakan Demir,keine Bedenken
+V50489,001304,Fuchs,Katharina,1973-03-13,Bayern Logistik GmbH,2024-04-09,Angebotsvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50425,001266,Hahn,Petra,1972-06-30,Stadtwerke Freising,2022-07-29,Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50363,001223,Schmidt,Lea,1974-04-05,Medtech Garching GmbH,2025-11-10,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50198,001126,Schwarz,Lukas,1978-03-10,Isar Bau AG,2025-03-21, Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50257,001164,Schulz,Uwe,2005-04-21,Stadtwerke Freising,2022-07-06,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50189,001121,Meyer,Jonas,1971-12-10,Brauerei Ostend KG,2022-04-11,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50354,001218,Herrmann,Michael,1988-04-22,Stadtwerke Freising,2022-08-26,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50413,001258,Schulz,Jülide,1993-10-18,Bayern Logistik GmbH,2024-04-25,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50152,001087,Fischer,Claudia,1973-03-06,Bayern Logistik GmbH,2022-09-17,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50221,001143,Mayer,Katharina,1963-02-28,Bayern Logistik GmbH,2026-07-10,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50085,001055,Hartmann,Jonas,1969-01-28,Brauerei Ostend KG,2023-07-03,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50273,001172,Hartmann,Sabine,1968-07-13,Isar Bau AG,2026-11-24,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50168,001103,Schröder,Julia,1983-02-05,Bayern Logistik GmbH,2024-08-08,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50302,001190,Lang,Zoë,1973-10-05,Stadtwerke Freising,2023-02-28,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50117,001069,Nowak,Klaus,1977-09-07,Alpen Pharma GmbH,2025-12-12,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50486,001301,Weber,Lukas,1996-12-03,Medtech Garching GmbH,2022-06-17,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50508,001319,Schulze,René,1969-07-25,Stadtwerke Freising,2023-04-17,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50149,001084,Wolf,Jürgen,1989-06-03,Bayern Logistik GmbH,2025-06-07,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50057,001038,Peters,Ahmet,1977-11-22,Brauerei Ostend KG,2026-06-27,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50037,001026,Hoffmann,Paul,1996-03-15,Isar Bau AG,2022-02-25,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50393,001248,Zimmermann,Klaus,1982-04-10,Bayern Logistik GmbH,2022-01-01,PFLICHTVORSORGE,Dr. med. Claire Vogt,befristet keine Bedenken
+V50310,001193,Fuchs,Sabine,1967-03-27,Isar Bau AG,2025-09-18,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50439,001273,Schmidt,Sabine,1964-05-22,Brauerei Ostend KG,2024-12-12,Angebotsvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50040,001028,Wolf,Sven,2004-06-23,Bayern Logistik GmbH,2025-07-21,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50050,001033,Krüger,Thomas,1988-05-22,Stadtwerke Freising,2024-09-15,Pflichtvorsorge,Dr. med. Hakan Demir,Bedenken
+V50170,001105,Wolf,Jan,1999-08-24,Bayern Logistik GmbH,2022-02-18,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50369,,Schäfer,Björn,1964-03-26,Medtech Garching GmbH,2026-06-30,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50449,001281,Möller,Christian,1975-01-25,Brauerei Ostend KG,2024-09-23,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50309,001193,Fuchs,Sabine,1967-03-27,Isar Bau AG,2024-03-24,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50243,001156,Schulze,Katharina,1980-08-21,Brauerei Ostend KG,2022-02-11,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50014,001011,Martin,Stefan,1979-01-19,Alpen Pharma GmbH,2024-03-08,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50011,001007,Lange,Stefan,1978-02-07,Alpen Pharma GmbH,2025-10-24,Eignungsuntersuchung,Dr. med. Petra Lindner,befristet keine Bedenken
+V50165,001101,Schulz,Petra,1970-02-25,Bayern Logistik GmbH,2026-11-09,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50068,001044,Martin,Mehmet,2002-06-25,Bayern Logistik GmbH,2023-12-14,Wunschvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50388,001245,Lang,Andrea,1990-11-04,Medtech Garching GmbH,2025-08-10,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50099,001061,Kaiser,Felix,1969-04-01,Medtech Garching GmbH,2024-09-29,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50304,001190,Lang,Zoë,1973-10-05,Stadtwerke Freising,2024-08-28,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50272,001172,Hartmann,Sabine,1968-07-13,Isar Bau AG,2023-10-30,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50491,001306,Moeller,Petra,1971-08-17,Stadtwerke Freising,2024-03-14,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50497,001312,Huber,Andreas,1964-12-13,Alpen Pharma GmbH,2024-01-27,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50344,001211,Weber,Christian,1974-05-03,Stadtwerke Freising,2023-09-19,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50120,001071,Vogel,Felix,1977-10-02,Medtech Garching GmbH,2023-12-05,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50009,001007,Lange,Stefan,1978-02-07,Alpen Pharma GmbH,2023-07-14,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50303,001190,Lang,Zoë,1973-10-05,Stadtwerke Freising,2024-11-17,pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50468,001293,Schmitz,Fatma,1995-05-06,Brauerei Ostend KG,2025-05-06,Eignungsuntersuchung,Dr. med. Claire Vogt,befristet keine Bedenken
+V50145,001082,Peters,Andreas,1974-09-24,Stadtwerke Freising,2022-06-11,Angebotsvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50340,001208,Huber,Michael,1994-08-16,Medtech Garching GmbH,2023-02-13,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50255,001163,Lange,Zoë,1997-07-18,Medtech Garching GmbH,2022-06-17,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50153,001089,Huber,Monika,1981-02-21,Stadtwerke Freising,2026-07-11,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50239,001154,Zimmermann,Frank,1962-08-13,Stadtwerke Freising,2024-06-16,Eignungsuntersuchung,Dr. med. Petra Lindner,Bedenken
+V50234,001151,Bauer,Uwe,1978-03-25,Stadtwerke Freising,2022-10-16,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50455,001285,Hofmann,Andreas,1977-06-20,Isar Bau AG,2026-01-08,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50214,001138,Schröder,René,1988-06-16,Medtech Garching GmbH,2023-12-28,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50333,001205,Hofmann,Lukas,1988-05-31,Alpen Pharma GmbH,2026-05-15,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50160,001096,Lehmann,Anna,2004-04-15,Alpen Pharma GmbH,2026-10-23,Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50184,001117,Dubois,Jana,1970-02-27,Brauerei Ostend KG,2024-01-04,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50373,,Müller,Jürgen,1995-07-06,Brauerei Ostend KG,2024-03-30,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50490,001305,Schmid,Uwe,1979-05-12,Stadtwerke Freising,2025-01-18,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50226,001146,Kaiser,Ursula,2005-06-21,Bayern Logistik GmbH,2022-10-07,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50290,001184,Schneider,Andrea,1978-05-14,Medtech Garching GmbH,2024-11-03,Eignungsuntersuchung,Dr. med. Petra Lindner,befristet keine Bedenken
+V50488,001304,Fuchs,Katharina,1973-03-13,Bayern Logistik GmbH,2025-07-17,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50396,001249,Weber,Chloé,2000-10-07,Bayern Logistik GmbH,2026-09-26,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50069,001045,Lange,Felix,2003-07-25,Brauerei Ostend KG,2026-07-25,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50460,001287,Rossi,Jörg,1982-11-04,Medtech Garching GmbH,2024-12-31,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50082,001053,Müller,Klaus,1989-11-12,Stadtwerke Freising,2023-07-17,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50213,001138,Schröder,René,1988-06-16,Medtech Garching GmbH,2022-04-25,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50240,001154,Zimmermann,Frank,1962-08-13,Stadtwerke Freising,2024-10-06,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50088,001056,Peters,Frank,1975-06-07,Medtech Garching GmbH,2024-07-10,wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50341,001209,Fischer,Jürgen,2000-01-04,Brauerei Ostend KG,2023-01-26,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50166,001101,Schulz,Petra,1970-02-25,Bayern Logistik GmbH,2022-06-26,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50415,001260,Schulze,Elif,1962-10-26,Alpen Pharma GmbH,2026-01-03,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50450,,Möller,Christian,1975-01-25,Brauerei Ostend KG,2023-10-19,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50327,001202,Walter,Jan,1998-06-22,Isar Bau AG,2025-04-14,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50157,001094,Weber,Ahmet,1980-04-14,Alpen Pharma GmbH,2025-10-12,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50231,001148,Scholz,Ursula,1974-12-06,Medtech Garching GmbH,2026-02-01,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50417,001261,Krüger,Jürgen,1970-08-12,Isar Bau AG,2025-01-16,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50043,001029,Nowak,Julia,2005-11-14,Stadtwerke Freising,2024-12-30,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50228,001147,Krüger,Jana,1992-01-23,Bayern Logistik GmbH,2025-11-21,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50419,001262,Schwarz,Stefan,1984-10-09,Stadtwerke Freising,2025-03-14,Eignungsuntersuchung,Dr. med. Claire Vogt,befristet keine Bedenken
+V50074,001048,Fischer,Uwe,1965-08-05,Isar Bau AG,2024-05-16,angebotsvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50498,001313,Maier,Sabine,1996-07-02,Brauerei Ostend KG,2026-06-09,Wunschvorsorge,Dr. med. Hakan Demir,Bedenken
+V50230,,Scholz,Ursula,1974-12-06,Medtech Garching GmbH,2025-11-11,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50021,001016,Weber,Marie,2002-12-17,Stadtwerke Freising,2024-03-05,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50115,001068,Yilmaz,Stefan,1979-02-28,Bayern Logistik GmbH,2024-02-01,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50211,001137,Klein,Jonas,1993-09-17,Alpen Pharma GmbH,2023-04-22, Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50131,001075,Schröder,Michael,1993-10-17,Brauerei Ostend KG,2026-06-09,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50084,001055,Hartmann,Jonas,1969-01-28,Brauerei Ostend KG,2024-11-12,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50091,001058,Mayer,Marie,1994-03-11,Alpen Pharma GmbH,2024-05-26,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50073,001048,Fischer,Uwe,1965-08-05,Isar Bau AG,2025-05-06,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50409,001256,Weiß,Zoë,2005-04-05,Stadtwerke Freising,2022-12-22,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50293,001186,Maier,Monika,2002-12-23,Alpen Pharma GmbH,2022-04-14,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50241,001155,Rossi,Stefan,1982-09-13,Bayern Logistik GmbH,2022-07-27,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50324,001200,Meyer,Zoë,1971-07-08,Medtech Garching GmbH,2025-10-24,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50281,001177,Scholz,Katharina,1982-06-29,Alpen Pharma GmbH,2025-10-26,Eignungsuntersuchung,Dr. med. Petra Lindner,Bedenken
+V50478,001298,Schneider,Elif,1989-07-31,Brauerei Ostend KG,2024-09-22,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50484,001300,Schmidt,Christian,2000-01-26,Stadtwerke Freising,2024-07-01,Wunschvorsorge,Dr. med. Hakan Demir,Bedenken
+V50156,001092,Weber,Lisa,1972-07-08,Alpen Pharma GmbH,2022-12-08,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50469,001293,Schmitz,Fatma,1995-05-06,Brauerei Ostend KG,2022-06-24,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50279,001176,Weber,Klaus,2004-05-26,Alpen Pharma GmbH,2025-06-01,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50032,001024,Meier,Thomas,2004-10-14,Medtech Garching GmbH,2022-12-30,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50314,001195,Lange,Klaus,1978-08-23,Medtech Garching GmbH,2023-01-21,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50432,001270,Fischer,Chloé,1983-07-23,Alpen Pharma GmbH,2022-12-22,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50089,001057,Schröder,Stefan,2001-11-29,Bayern Logistik GmbH,2026-11-08,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50199,001127,Neumann,Michael,2005-09-14,Bayern Logistik GmbH,2022-03-02,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50382,001241,Jung,Jana,1971-12-10,Alpen Pharma GmbH,2024-11-29,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50424,001266,Hahn,Petra,1972-06-30,Stadtwerke Freising,2023-02-22,Pflichtvorsorge,Dr. med. Hakan Demir,Bedenken
+V50360,001221,Klein,Sarah,1977-09-15,Stadtwerke Freising,2023-02-11,Angebotsvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50093,001058,Mayer,Marie,1994-03-11,Alpen Pharma GmbH,2025-03-13,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50067,001044,Martin,Mehmet,2002-06-25,Bayern Logistik GmbH,2024-03-06,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50086,001056,Peters,Frank,1975-06-07,Medtech Garching GmbH,2024-06-22,angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50300,001189,Meyer,Fatma,1962-08-17,Alpen Pharma GmbH,2024-03-02,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50246,001159,Schwarz,Jonas,1999-07-27,Stadtwerke Freising,2024-09-15,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50025,001018,Jung,Frank,1986-03-06,Alpen Pharma GmbH,2023-07-20,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50506,001317,Hofmann,Uwe,2002-02-22,Alpen Pharma GmbH,2022-06-07,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50224,001145,Lehmann,Uwe,1991-03-24,Brauerei Ostend KG,2022-05-29,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50482,001300,Schmidt,Christian,2000-01-26,Stadtwerke Freising,2026-02-24,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50056,001037,Wolf,Ursula,1998-03-23,Brauerei Ostend KG,2022-02-16,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50016,001011,Martin,Stefan,1979-01-19,Alpen Pharma GmbH,2024-01-08,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50042,001029,Nowak,Julia,2005-11-14,Stadtwerke Freising,2024-07-08,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50496,001310,Becker,Jan,1997-07-13,Isar Bau AG,2022-03-24,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50238,001152,Hahn,Laura,1971-02-18,Alpen Pharma GmbH,2023-12-19,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50102,001062,Herrmann,Anna,1967-01-07,Bayern Logistik GmbH,2026-03-16,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50013,001010,Schneider,Jörg,1972-03-22,Alpen Pharma GmbH,2022-11-12,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50392,001248,Zimmermann,Klaus,1982-04-10,Bayern Logistik GmbH,2024-04-24,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50292,001184,Schneider,Andrea,1978-05-14,Medtech Garching GmbH,2026-11-28,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50065,001041,Schulz,Sabine,1970-03-26,Alpen Pharma GmbH,2024-01-20,Wunschvorsorge,Dr. med. Petra Lindner,Bedenken
+V50077,001049,Lang,Lukas,1980-02-11,Bayern Logistik GmbH,2023-10-07,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50471,001295,Weiß,Ahmet,1965-07-17,Brauerei Ostend KG,2025-06-17,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50280,001176,Weber,Klaus,2004-05-26,Alpen Pharma GmbH,2023-07-19,Eignungsuntersuchung,Dr. med. Petra Lindner,befristet keine Bedenken
+V50410,001257,Walter,Jörg,1968-05-06,Alpen Pharma GmbH,2025-05-14,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50237,001152,Hahn,Laura,1971-02-18,Alpen Pharma GmbH,2023-06-28,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50137,001078,Schmitt,Lisa,1986-11-14,Isar Bau AG,2022-08-19,Angebotsvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50441,001275,Rossi,René,1977-01-15,Isar Bau AG,2024-04-06,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50274,001173,Schäfer,Markus,1965-07-17,Stadtwerke Freising,2024-12-06,Eignungsuntersuchung,Dr. med. Petra Lindner,Bedenken
+V50347,001212,Meier,Monika,1989-02-27,Brauerei Ostend KG,2023-12-03,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50384,001242,Maier,Uwe,1970-09-12,Alpen Pharma GmbH,2026-09-15,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50515,009005,,,,,2023-08-30,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50456,001285,Hofmann,Andreas,1977-06-20,Isar Bau AG,2022-05-31,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50379,001239,Rossi,Elif,1965-12-14,Brauerei Ostend KG,2022-08-20,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50381,001241,Jung,Jana,1971-12-10,Alpen Pharma GmbH,2026-11-14,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50367,001227,Weiß,Jana,1996-11-05,Stadtwerke Freising,2023-08-30,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50330,001204,Kaya,Lea,1966-12-07,Medtech Garching GmbH,2023-09-04,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50452,001282,Wolf,Andrea,1980-09-08,Isar Bau AG,2023-03-08,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50332,001205,Hofmann,Lukas,1988-05-31,Alpen Pharma GmbH,2024-07-26,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50391,001246,Hoffmann,Petra,1965-01-23,Brauerei Ostend KG,2022-09-01,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50051,001036,Neumann,Jörg,1983-10-11,Isar Bau AG,2022-10-18,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50320,001198,Wolf,Elif,1966-06-16,Medtech Garching GmbH,2026-05-27, Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50220,001143,Mayer,Katharina,1963-02-28,Bayern Logistik GmbH,2022-01-02,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50111,,Jung,Tim,1997-02-04,Brauerei Ostend KG,2026-10-23,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50143,001081,Krause,Zoë,1971-08-03,Stadtwerke Freising,2023-08-10,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50487,001302,König,Laura,1989-02-21,Isar Bau AG,2023-06-24,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50446,001279,Wolf,Lisa,1967-06-20,Bayern Logistik GmbH,2024-02-21,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50070,001047,Jung,Tim,1964-07-25,Bayern Logistik GmbH,2022-10-02,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50414,001259,Fuchs,Jana,1998-06-24,Isar Bau AG,2025-12-28,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50026,001020,Martin,Stefan,1968-11-09,Medtech Garching GmbH,2023-05-31,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50376,001237,Martin,Tim,1987-10-30,Brauerei Ostend KG,2025-04-24,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50059,001038,Peters,Ahmet,1977-11-22,Brauerei Ostend KG,2023-11-09,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50514,009004,,,,,2023-01-12,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50334,001206,Fischer,Lena,1995-04-10,Brauerei Ostend KG,2022-12-29,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50034,001025,Schulze,Stefan,2001-01-18,Medtech Garching GmbH,2023-10-30,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50427,001267,Popescu,Marie,1978-07-02,Medtech Garching GmbH,2024-02-21,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50394,001249,Weber,Chloé,2000-10-07,Bayern Logistik GmbH,2023-09-16,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50385,001243,Wolf,Stefan,1968-07-27,Alpen Pharma GmbH,2026-10-05,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50072,001047,Jung,Tim,1964-07-25,Bayern Logistik GmbH,2025-11-21,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50318,001196,Öztürk,Ahmet,1991-05-19,Bayern Logistik GmbH,2024-03-06,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50219,001142,Krause,Julia,1988-10-29,Bayern Logistik GmbH,2025-05-17,Angebotsvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50323,001199,Fischer,Fatma,1974-05-18,Isar Bau AG,2026-02-26,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50339,,Huber,Michael,1994-08-16,Medtech Garching GmbH,2024-02-25,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50193,001122,Lehmann,Claudia,1985-10-25,Alpen Pharma GmbH,2022-05-07,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50180,001113,Möller,Lena,1981-07-15,Isar Bau AG,2025-12-06,Wunschvorsorge,Dr. med. Hakan Demir,Bedenken
+V50271,001171,Popescu,Anna,1964-01-24,Alpen Pharma GmbH,2022-06-28,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50054,001037,Wolf,Ursula,1998-03-23,Brauerei Ostend KG,2025-11-27,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50218,001140,Fischer,Markus,1997-07-22,Alpen Pharma GmbH,2022-12-26,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50319,001197,Neumann,Laura,1992-12-18,Alpen Pharma GmbH,2023-12-04,Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50095,001059,Schulze,Ursula,1973-04-07,Bayern Logistik GmbH,2023-08-16,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50188,001121,Meyer,Jonas,1971-12-10,Brauerei Ostend KG,2023-05-24,Wunschvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50331,001204,Kaya,Lea,1966-12-07,Medtech Garching GmbH,2022-10-09,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50459,001287,Rossi,Jörg,1982-11-04,Medtech Garching GmbH,2023-10-10,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50322,001198,Wolf,Elif,1966-06-16,Medtech Garching GmbH,2023-01-06,Wunschvorsorge,Dr. med. Petra Lindner,Bedenken
+V50122,001071,Vogel,Felix,1977-10-02,Medtech Garching GmbH,2022-07-02,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50429,001268,Vogel,Fatma,1984-07-23,Stadtwerke Freising,2023-02-20,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50096,001060,Rossi,Katharina,1963-12-24,Bayern Logistik GmbH,2026-03-17,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50348,001213,Dubois,René,1991-03-14,Stadtwerke Freising,2026-07-21,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50186,001118,Krüger,Katharina,2001-06-28,Stadtwerke Freising,2026-07-12,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50167,001102,Richter,Petra,1976-08-30,Alpen Pharma GmbH,2023-08-21,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50480,001299,Weber,Jörg,1990-08-07,Brauerei Ostend KG,2024-01-17,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50195,001123,Hofmann,Petra,1974-02-25,Alpen Pharma GmbH,2023-06-15,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50108,001065,Peters,Stefan,1977-11-12,Stadtwerke Freising,2025-01-25,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50007,001004,Möller,René,1993-06-17,Stadtwerke Freising,2022-04-20,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50430,001269,Nowak,Jan,1997-12-10,Stadtwerke Freising,2025-01-24,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50389,001245,Lang,Andrea,1990-11-04,Medtech Garching GmbH,2022-06-11,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50353,001216,Hartmann,Lena,1992-10-22,Brauerei Ostend KG,2025-09-17,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50399,001251,Schulze,Lena,2004-12-17,Bayern Logistik GmbH,2023-03-31,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50423,001266,Hahn,Petra,1972-06-30,Stadtwerke Freising,2023-05-29,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50355,001218,Herrmann,Michael,1988-04-22,Stadtwerke Freising,2022-09-11,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50492,001307,Bauer,Sarah,1968-02-02,Bayern Logistik GmbH,2024-08-09,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50202,001129,Krüger,Lea,2005-04-23,Bayern Logistik GmbH,2025-06-22,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50511,009001,,,,,2026-03-25,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50448,001280,Weber,Sarah,1999-07-14,Brauerei Ostend KG,2026-08-11,?,Dr. med. Claire Vogt,befristet keine Bedenken
+V50017,001013,Mayer,René,1969-09-04,Stadtwerke Freising,2024-06-01,Eignungsuntersuchung,Dr. med. Claire Vogt,befristet keine Bedenken
+V50277,001174,Schmid,Sven,1968-06-02,Isar Bau AG,2026-05-16,Pflichtvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50245,001159,Schwarz,Jonas,1999-07-27,Stadtwerke Freising,2022-07-10,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50217,001139,Köhler,Lukas,1991-01-19,Isar Bau AG,2022-10-19,Angebotsvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50270,001171,Popescu,Anna,1964-01-24,Alpen Pharma GmbH,2026-09-05,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50028,001021,Mayer,Julia,1979-04-06,Brauerei Ostend KG,2022-10-05,Wunschvorsorge,Dr. med. Petra Lindner,Bedenken
+V50066,001043,Hahn,Lukas,1969-06-17,Brauerei Ostend KG,2025-10-05,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50453,001284,Schneider,Chloé,1979-05-10,Alpen Pharma GmbH,2025-01-06,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50493,001308,Meyer,Zoë,2005-05-27,Alpen Pharma GmbH,2022-01-22,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50144,001081,Krause,Zoë,1971-08-03,Stadtwerke Freising,2022-06-18,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50461,001289,Bauer,Laura,1997-06-27,Isar Bau AG,2025-04-14,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50321,001198,Wolf,Elif,1966-06-16,Medtech Garching GmbH,2024-11-04,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50252,001162,Dubois,Ahmet,1963-12-17,Alpen Pharma GmbH,2022-01-08,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50141,001080,Zimmermann,Jonas,1971-06-06,Brauerei Ostend KG,2025-04-17,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50364,001226,Lange,Ahmet,1982-05-08,Alpen Pharma GmbH,2022-07-02,Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50305,001191,Wagner,Zoë,1972-06-27,Brauerei Ostend KG,2026-06-29,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50342,001209,Fischer,Jürgen,2000-01-04,Brauerei Ostend KG,2025-07-07,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50191,001122,Lehmann,Claudia,1985-10-25,Alpen Pharma GmbH,2025-01-31,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50350,001215,Weiß,Sarah,1976-01-08,Brauerei Ostend KG,2024-10-30,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50022,001016,Weber,Marie,2002-12-17,Stadtwerke Freising,2023-05-13,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50278,001175,Meier,Katharina,1991-11-30,Bayern Logistik GmbH,2024-04-21,Wunschvorsorge,Dr. med. Hakan Demir,Bedenken
+V50004,001003,Meyer,Jan,1972-06-08,Stadtwerke Freising,2025-02-28,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50253,001163,Lange,Zoë,1997-07-18,Medtech Garching GmbH,2025-07-04,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50451,001282,Wolf,Andrea,1980-09-08,Isar Bau AG,2024-12-28,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50062,001040,Kaya,Sarah,1973-02-25,Isar Bau AG,2024-07-09,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50374,001234,Müller,Jürgen,1995-07-06,Brauerei Ostend KG,2025-11-13,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50080,001051,Richter,Zoë,1994-02-16,Alpen Pharma GmbH,2024-05-01,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50183,001115,Rossi,Andreas,1974-07-06,Brauerei Ostend KG,2024-07-09,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50335,001206,Fischer,Lena,1995-04-10,Brauerei Ostend KG,2022-01-10,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50431,001269,Nowak,Jan,1997-12-10,Stadtwerke Freising,2023-08-26,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50404,001253,Möller,Klaus,1981-09-17,Stadtwerke Freising,2023-03-18,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50106,001064,Schneider,Jonas,1978-05-11,Bayern Logistik GmbH,2024-03-25,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50136,001077,Peters,Sarah,1994-04-15,Alpen Pharma GmbH,2023-08-29, Pflichtvorsorge,Dr. med. Petra Lindner,Bedenken
+V50124,001073,Schneider,Sarah,1988-10-05,Brauerei Ostend KG,2025-10-18,Angebotsvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50121,001071,Vogel,Felix,1977-10-02,Medtech Garching GmbH,2024-09-05,Pflichtvorsorge,Dr. med. Petra Lindner,Bedenken
+V50512,009002,,,,,2024-06-05,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50256,001164,Schulz,Uwe,2005-04-21,Stadtwerke Freising,2024-08-22,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50098,001061,Kaiser,Felix,1969-04-01,Medtech Garching GmbH,2025-12-27,Wunschvorsorge,Dr. med. Petra Lindner,Bedenken
+V50094,001059,Schulze,Ursula,1973-04-07,Bayern Logistik GmbH,2025-01-08, Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50138,001078,Schmitt,Lisa,1986-11-14,Isar Bau AG,2022-05-26,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50294,001186,Maier,Monika,2002-12-23,Alpen Pharma GmbH,2023-07-16,Wunschvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50112,001067,Jung,Tim,1997-02-04,Brauerei Ostend KG,2022-01-02,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50182,001114,Meier,Sabine,1999-01-15,Medtech Garching GmbH,2026-05-17,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50161,001097,Dubois,Sabine,1986-02-22,Medtech Garching GmbH,2023-10-22,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50244,001158,Neumann,Ahmet,1977-03-31,Stadtwerke Freising,2022-12-15,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50504,001316,Maier,Christian,1975-08-23,Isar Bau AG,2024-09-24,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50284,001179,Scholz,Lisa,1962-12-26,Medtech Garching GmbH,2023-07-29,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50039,001027,Schmidt,Sarah,2003-09-05,Alpen Pharma GmbH,2026-08-05,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50176,001110,Dubois,Zoë,1988-12-07,Bayern Logistik GmbH,2026-03-12, Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50406,001255,Weber,Jana,1966-03-29,Stadtwerke Freising,2024-07-25,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50048,001032,Krause,Monika,1982-04-03,Bayern Logistik GmbH,2024-11-11,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50148,001084,Wolf,Jürgen,1989-06-03,Bayern Logistik GmbH,2022-06-26,Eignungsuntersuchung,Dr. med. Petra Lindner,Bedenken
+V50128,001074,Schmitz,Jülide,1984-12-10,Bayern Logistik GmbH,2025-11-07,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50454,001285,Hofmann,Andreas,1977-06-20,Isar Bau AG,2025-11-06,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50005,001004,Möller,René,1993-06-17,Stadtwerke Freising,2025-01-12,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50275,001173,Schäfer,Markus,1965-07-17,Stadtwerke Freising,2022-11-03,Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50421,,Hartmann,Zoë,1994-04-12,Isar Bau AG,2022-10-25,pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50405,001253,Möller,Klaus,1981-09-17,Stadtwerke Freising,2022-08-09,Eignungsuntersuchung,Dr. med. Petra Lindner,befristet keine Bedenken
+V50509,,Schulze,René,1969-07-25,Stadtwerke Freising,2024-09-13,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50162,001098,Neumann,Ahmet,1983-10-14,Bayern Logistik GmbH,2026-08-19,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50485,,Weber,Lukas,1996-12-03,Medtech Garching GmbH,2022-08-11,Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50113,001068,Yilmaz,Stefan,1979-02-28,Bayern Logistik GmbH,2023-09-11, Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50325,001201,Wolf,Lena,1997-04-20,Stadtwerke Freising,2023-12-29,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50196,001124,Weiß,Jan,1976-02-26,Bayern Logistik GmbH,2025-08-15,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50035,001025,Schulze,Stefan,2001-01-18,Medtech Garching GmbH,2024-01-18,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50133,001076,Hartmann,Ahmet,1965-02-20,Medtech Garching GmbH,2025-05-13,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50368,001227,Weiß,Jana,1996-11-05,Stadtwerke Freising,2022-07-24,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50247,001160,Köhler,Ursula,1977-06-25,Alpen Pharma GmbH,2027-05-31,angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50015,001011,Martin,Stefan,1979-01-19,Alpen Pharma GmbH,2022-07-07,Pflichtvorsorge,Dr. med. Hakan Demir,Bedenken
+V50483,001300,Schmidt,Christian,2000-01-26,Stadtwerke Freising,2022-10-03,Wunschvorsorge,Dr. med. Hakan Demir,Bedenken
+V50236,001152,Hahn,Laura,1971-02-18,Alpen Pharma GmbH,2022-07-01,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50349,001214,Öztürk,Sophie,1980-07-24,Alpen Pharma GmbH,2026-01-29,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50235,001151,Bauer,Uwe,1978-03-25,Stadtwerke Freising,2023-05-03,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50475,001297,Mayer,Sabine,1969-06-23,Medtech Garching GmbH,2024-09-24,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50125,001073,Schneider,Sarah,1988-10-05,Brauerei Ostend KG,2025-02-27,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50500,001315,Vogel,Christian,1981-05-29,Stadtwerke Freising,2024-12-03,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50289,001183,Popescu,René,1990-12-29,Bayern Logistik GmbH,2026-06-09,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50194,001123,Hofmann,Petra,1974-02-25,Alpen Pharma GmbH,2024-02-02,PFLICHTVORSORGE,Dr. med. Claire Vogt,befristet keine Bedenken
+V50227,001147,Krüger,Jana,1992-01-23,Bayern Logistik GmbH,2024-09-24,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50356,001218,Herrmann,Michael,1988-04-22,Stadtwerke Freising,2023-02-25,Pflichtvorsorge,Dr. med. Hakan Demir,Bedenken
+V50129,001074,Schmitz,Jülide,1984-12-10,Bayern Logistik GmbH,2022-07-25,Angebotsvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50380,001239,Rossi,Elif,1965-12-14,Brauerei Ostend KG,,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50276,001174,Schmid,Sven,1968-06-02,Isar Bau AG,2026-04-03,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50132,001075,Schröder,Michael,1993-10-17,Brauerei Ostend KG,2025-08-13,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50263,001168,Braun,Chloé,1994-03-29,Brauerei Ostend KG,2026-09-18,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50060,001039,Lang,René,1990-12-27,Bayern Logistik GmbH,2025-07-13,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50175,001109,Schmitt,Marie,1965-05-30,Stadtwerke Freising,2026-09-28,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50151,001087,Fischer,Claudia,1973-03-06,Bayern Logistik GmbH,2023-12-12,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50258,001165,Wagner,Monika,2002-11-03,Brauerei Ostend KG,2024-01-27,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50038,001027,Schmidt,Sarah,2003-09-05,Alpen Pharma GmbH,2026-06-22,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50390,001246,Hoffmann,Petra,1965-01-23,Brauerei Ostend KG,2022-06-30,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50055,001037,Wolf,Ursula,1998-03-23,Brauerei Ostend KG,2023-09-07,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50419,001262,Schwarz,Stefan,1984-10-09,Stadtwerke Freising,2025-03-14,Eignungsuntersuchung,Dr. med. Claire Vogt,befristet keine Bedenken
+V50209,001134,Huber,Stefan,2004-07-04,Isar Bau AG,2022-02-23,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50436,001272,Rossi,Ahmet,1966-02-11,Isar Bau AG,2023-10-23,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50134,001076,Hartmann,Ahmet,1965-02-20,Medtech Garching GmbH,2026-10-03,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50464,001290,Schulze,Fatma,1998-07-30,Stadtwerke Freising,2024-03-20,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50295,001187,Kaya,Lisa,1995-06-28,Alpen Pharma GmbH,2025-07-25,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50207,001133,Krause,Petra,1975-05-04,Stadtwerke Freising,2024-09-09,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50233,001149,Meier,Andreas,1976-02-10,Alpen Pharma GmbH,2026-07-15, Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50426,001267,Popescu,Marie,1978-07-02,Medtech Garching GmbH,2023-05-02, Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50311,,Zimmermann,Jürgen,1967-03-18,Bayern Logistik GmbH,2023-08-02,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50116,001069,Nowak,Klaus,1977-09-07,Alpen Pharma GmbH,2023-09-18,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50408,001256,Weiß,Zoë,2005-04-05,Stadtwerke Freising,2024-09-16,Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50178,001112,Nowak,Ursula,1966-09-26,Brauerei Ostend KG,2025-03-08,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50179,001112,Nowak,Ursula,1966-09-26,Brauerei Ostend KG,2023-04-30,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50299,001189,Meyer,Fatma,1962-08-17,Alpen Pharma GmbH,2026-08-29,pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50502,001315,Vogel,Christian,1981-05-29,Stadtwerke Freising,2024-01-19,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50372,001233,Vogel,Christian,1996-04-12,Alpen Pharma GmbH,2024-02-03,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50146,,Lang,Jonas,1972-01-29,Isar Bau AG,2024-03-11,Pflichtvorsorge,Dr. med. Hakan Demir,Bedenken
+V50473,001297,Mayer,Sabine,1969-06-23,Medtech Garching GmbH,2025-01-30,pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50462,001289,Bauer,Laura,1997-06-27,Isar Bau AG,2024-01-03,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50036,001026,Hoffmann,Paul,1996-03-15,Isar Bau AG,2025-01-22, Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50361,001221,Klein,Sarah,1977-09-15,Stadtwerke Freising,2023-02-18,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50378,001239,Rossi,Elif,1965-12-14,Brauerei Ostend KG,2026-09-14,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50008,001006,Krüger,Katharina,1968-12-22,Isar Bau AG,2025-05-24,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50428,001268,Vogel,Fatma,1984-07-23,Stadtwerke Freising,2022-04-21,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50103,001063,Rossi,Paul,1988-02-17,Stadtwerke Freising,2024-09-26,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50301,001189,Meyer,Fatma,1962-08-17,Alpen Pharma GmbH,2026-05-17,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50208,001134,Huber,Stefan,2004-07-04,Isar Bau AG,2023-10-21,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50203,001129,Krüger,Lea,2005-04-23,Bayern Logistik GmbH,2024-10-18,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50343,001210,Schmid,Klaus,1965-04-19,Bayern Logistik GmbH,2022-09-22,Pflichtvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50181,001113,Möller,Lena,1981-07-15,Isar Bau AG,2023-07-11,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50205,001133,Krause,Petra,1975-05-04,Stadtwerke Freising,2026-06-21,Angebotsvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50400,001251,Schulze,Lena,2004-12-17,Bayern Logistik GmbH,2026-08-27,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50142,001080,Zimmermann,Jonas,1971-06-06,Brauerei Ostend KG,2023-03-18,Pflichtvorsorge,Dr. med. Petra Lindner,Bedenken
+V50045,001031,Köhler,Jan,1993-12-24,Alpen Pharma GmbH,2025-09-23,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50081,001053,Müller,Klaus,1989-11-12,Stadtwerke Freising,2022-03-05,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50001,001002,Lang,Frank,1965-11-25,Stadtwerke Freising,2023-07-29,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50444,001279,Wolf,Lisa,1967-06-20,Bayern Logistik GmbH,2023-12-10,Eignungsuntersuchung,Dr. med. Petra Lindner,befristet keine Bedenken
+V50123,001072,Schmidt,Sarah,2001-05-05,Alpen Pharma GmbH,2023-09-05,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50185,001117,Dubois,Jana,1970-02-27,Brauerei Ostend KG,2024-08-06,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50019,001014,Lange,Katharina,2003-07-06,Medtech Garching GmbH,2023-12-26,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50346,001212,Meier,Monika,1989-02-27,Brauerei Ostend KG,2024-12-09,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50087,001056,Peters,Frank,1975-06-07,Medtech Garching GmbH,2026-02-16,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50445,001279,Wolf,Lisa,1967-06-20,Bayern Logistik GmbH,2025-06-26,angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50119,001070,Peters,Jan,1979-11-16,Alpen Pharma GmbH,2024-11-29,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50358,001219,Werner,Paul,2001-03-10,Medtech Garching GmbH,2025-12-06,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50265,001169,Wolf,René,1992-09-13,Alpen Pharma GmbH,2024-09-02,Wunschvorsorge,Dr. med. Petra Lindner,Bedenken
+V50262,001168,Braun,Chloé,1994-03-29,Brauerei Ostend KG,2024-04-27, Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50307,001192,Huber,Sophie,1991-01-20,Bayern Logistik GmbH,2024-02-11,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50507,001318,Kaiser,Frank,1974-04-24,Isar Bau AG,2022-11-19,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50018,001014,Lange,Katharina,2003-07-06,Medtech Garching GmbH,2024-04-15,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50100,001062,Herrmann,Anna,1967-01-07,Bayern Logistik GmbH,2024-04-28,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50442,001276,Rossi,Ursula,1993-03-23,Isar Bau AG,2025-09-20,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50266,001170,Wagner,Chloé,1993-07-29,Bayern Logistik GmbH,2022-03-13,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50463,001289,Bauer,Laura,1997-06-27,Isar Bau AG,2025-05-27,Pflichtvorsorge,Dr. med. Hakan Demir,Bedenken
+V50337,001207,Krause,Elif,1985-01-08,Stadtwerke Freising,2026-05-28,Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50104,001063,Rossi,Paul,1988-02-17,Stadtwerke Freising,2026-11-15,Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50006,001004,Möller,René,1993-06-17,Stadtwerke Freising,2026-06-07,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50225,001145,Lehmann,Uwe,1991-03-24,Brauerei Ostend KG,2025-04-15,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50254,001163,Lange,Zoë,1997-07-18,Medtech Garching GmbH,2022-02-22,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50328,001203,Yilmaz,Björn,1962-02-16,Alpen Pharma GmbH,2022-04-20,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50090,001057,Schröder,Stefan,2001-11-29,Bayern Logistik GmbH,2026-07-19,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50420,001262,Schwarz,Stefan,1984-10-09,Stadtwerke Freising,2023-08-09,Eignungsuntersuchung,Dr. med. Petra Lindner,befristet keine Bedenken
+V50495,001309,Popescu,Lisa,2000-03-10,Isar Bau AG,2025-03-05,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50030,001023,Vogel,Chloé,1977-04-05,Bayern Logistik GmbH,2024-05-31,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50306,001191,Wagner,Zoë,1972-06-27,Brauerei Ostend KG,2025-05-30, Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50365,001226,Lange,Ahmet,1982-05-08,Alpen Pharma GmbH,2022-11-02,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50147,001084,Wolf,Jürgen,1989-06-03,Bayern Logistik GmbH,2026-09-30,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50267,001170,Wagner,Chloé,1993-07-29,Bayern Logistik GmbH,2022-12-21,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50336,001206,Fischer,Lena,1995-04-10,Brauerei Ostend KG,2026-04-08,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50472,001296,Braun,Sarah,1965-08-04,Alpen Pharma GmbH,2025-10-06,Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50477,001298,Schneider,Elif,1989-07-31,Brauerei Ostend KG,2025-06-22,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50197,001125,Jung,Jürgen,1974-05-28,Medtech Garching GmbH,2022-09-08,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50371,001233,Vogel,Christian,1996-04-12,Alpen Pharma GmbH,2025-06-27,wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50020,001015,Rossi,Laura,1972-04-10,Bayern Logistik GmbH,2026-11-04,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50312,001194,Zimmermann,Jürgen,1967-03-18,Bayern Logistik GmbH,2024-09-13,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50041,001029,Nowak,Julia,2005-11-14,Stadtwerke Freising,2022-11-12,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50503,001316,Maier,Christian,1975-08-23,Isar Bau AG,2023-04-02,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50114,001068,Yilmaz,Stefan,1979-02-28,Bayern Logistik GmbH,2025-09-02,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50135,001077,Peters,Sarah,1994-04-15,Alpen Pharma GmbH,2024-11-09,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50033,001025,Schulze,Stefan,2001-01-18,Medtech Garching GmbH,2025-11-24,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50046,001031,Köhler,Jan,1993-12-24,Alpen Pharma GmbH,2022-04-01,Eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50223,001145,Lehmann,Uwe,1991-03-24,Brauerei Ostend KG,2022-10-18,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50308,001192,Huber,Sophie,1991-01-20,Bayern Logistik GmbH,2023-03-23,EIGNUNGSUNTERSUCHUNG,Dr. med. Hakan Demir,befristet keine Bedenken
+V50242,001155,Rossi,Stefan,1982-09-13,Bayern Logistik GmbH,2022-11-30,eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50075,001049,Lang,Lukas,1980-02-11,Bayern Logistik GmbH,2025-08-14,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50422,001265,Hartmann,Zoë,1994-04-12,Isar Bau AG,2023-02-14,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50047,001031,Köhler,Jan,1993-12-24,Alpen Pharma GmbH,2022-08-05,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50412,001257,Walter,Jörg,1968-05-06,Alpen Pharma GmbH,,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50003,001002,Lang,Frank,1965-11-25,Stadtwerke Freising,2026-03-21,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50326,001202,Walter,Jan,1998-06-22,Isar Bau AG,2026-06-03,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50200,001127,Neumann,Michael,2005-09-14,Bayern Logistik GmbH,2022-12-20,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50481,001299,Weber,Jörg,1990-08-07,Brauerei Ostend KG,2027-04-08,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50027,001021,Mayer,Julia,1979-04-06,Brauerei Ostend KG,2025-06-16,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50494,001308,Meyer,Zoë,2005-05-27,Alpen Pharma GmbH,2026-03-31,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50351,001215,Weiß,Sarah,1976-01-08,Brauerei Ostend KG,2025-12-27,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50357,001219,Werner,Paul,2001-03-10,Medtech Garching GmbH,2022-07-26,Wunschvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50315,001195,Lange,Klaus,1978-08-23,Medtech Garching GmbH,2022-04-27,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50282,001177,Scholz,Katharina,1982-06-29,Alpen Pharma GmbH,2023-11-10,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50411,001257,Walter,Jörg,1968-05-06,Alpen Pharma GmbH,2027-03-31,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50174,001106,Lehmann,Jörg,1967-02-18,Stadtwerke Freising,2022-05-03,Angebotsvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50403,001252,Möller,Julia,1984-08-19,Medtech Garching GmbH,2025-06-05,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50206,001133,Krause,Petra,1975-05-04,Stadtwerke Freising,2026-06-16,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50261,001167,Krüger,Jülide,1993-01-27,Brauerei Ostend KG,2026-03-21,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50110,001067,Jung,Tim,1997-02-04,Brauerei Ostend KG,2026-05-25,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50052,001036,Neumann,Jörg,1983-10-11,Isar Bau AG,2024-07-21,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50083,001054,Schulze,Felix,1967-12-11,Alpen Pharma GmbH,2026-05-18,Eignungsuntersuchung,Dr. med. Claire Vogt,Bedenken
+V50359,001219,Werner,Paul,2001-03-10,Medtech Garching GmbH,2024-11-13,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50401,001251,Schulze,Lena,2004-12-17,Bayern Logistik GmbH,2024-02-05,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50229,001147,Krüger,Jana,1992-01-23,Bayern Logistik GmbH,2026-07-27,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50118,001069,Nowak,Klaus,1977-09-07,Alpen Pharma GmbH,2024-09-03, Pflichtvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50383,001241,Jung,Jana,1971-12-10,Alpen Pharma GmbH,2024-09-13,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50061,001039,Lang,René,1990-12-27,Bayern Logistik GmbH,2024-03-21,Pflichtvorsorge,Dr. med. Claire Vogt,befristet keine Bedenken
+V50338,001207,Krause,Elif,1985-01-08,Stadtwerke Freising,2024-06-07,eignungsuntersuchung,Dr. med. Hakan Demir,Bedenken
+V50443,001277,Popescu,Andreas,1962-11-08,Alpen Pharma GmbH,2023-03-24,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50438,001273,Schmidt,Sabine,1964-05-22,Brauerei Ostend KG,2024-01-04,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50071,001047,Jung,Tim,1964-07-25,Bayern Logistik GmbH,2023-09-18,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50377,001237,Martin,Tim,1987-10-30,Brauerei Ostend KG,2023-01-07,Eignungsuntersuchung,Dr. med. Hakan Demir,befristet keine Bedenken
+V50204,001132,Becker,Frank,1996-04-16,Brauerei Ostend KG,2024-02-24,Angebotsvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50362,001222,König,Sophie,1998-03-18,Brauerei Ostend KG,2022-11-25,Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50397,001250,Krause,Sven,1991-03-29,Isar Bau AG,2025-05-13,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50177,001110,Dubois,Zoë,1988-12-07,Bayern Logistik GmbH,2024-11-01,Angebotsvorsorge,Dr. med. Claire Vogt,Bedenken
+V50296,001187,Kaya,Lisa,1995-06-28,Alpen Pharma GmbH,2023-05-11,Wunschvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50158,001094,Weber,Ahmet,1980-04-14,Alpen Pharma GmbH,2022-01-06,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50130,001075,Schröder,Michael,1993-10-17,Brauerei Ostend KG,2024-02-26,Wunschvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50505,001317,Hofmann,Uwe,2002-02-22,Alpen Pharma GmbH,2022-10-12,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50285,001180,König,Jörg,1996-11-29,Medtech Garching GmbH,2022-10-03,Wunschvorsorge,Dr. med. Claire Vogt,Bedenken
+V50287,001182,Huber,Felix,1992-05-27,Medtech Garching GmbH,2024-06-23,Angebotsvorsorge,Dr. med. Hakan Demir,Bedenken
+V50190,001121,Meyer,Jonas,1971-12-10,Brauerei Ostend KG,2022-03-05,,Dr. med. Hakan Demir,befristet keine Bedenken
+V50092,001058,Mayer,Marie,1994-03-11,Alpen Pharma GmbH,2026-05-27,Angebotsvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50248,001160,Köhler,Ursula,1977-06-25,Alpen Pharma GmbH,2023-11-10,Angebotsvorsorge,Dr. med. Petra Lindner,Bedenken
+V50286,001181,Vogel,Sophie,1989-03-26,Alpen Pharma GmbH,2023-07-06,Eignungsuntersuchung,Dr. med. Claire Vogt,keine Bedenken
+V50402,001252,Möller,Julia,1984-08-19,Medtech Garching GmbH,2022-10-15,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken
+V50513,009003,,,,,2024-08-03,Eignungsuntersuchung,Dr. med. Hakan Demir,keine Bedenken
+V50212,001137,Klein,Jonas,1993-09-17,Alpen Pharma GmbH,2025-09-07,Angebotsvorsorge,Dr. med. Hakan Demir,befristet keine Bedenken
+V50105,001064,Schneider,Jonas,1978-05-11,Bayern Logistik GmbH,2025-09-22,Wunschvorsorge,Dr. med. Petra Lindner,befristet keine Bedenken
+V50387,001244,Hahn,René,1965-05-19,Isar Bau AG,2023-07-24,Pflichtvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50407,001255,Weber,Jana,1966-03-29,Stadtwerke Freising,2024-12-22, Pflichtvorsorge,Dr. med. Claire Vogt,Bedenken
+V50283,001178,Wagner,Sophie,1979-02-09,Stadtwerke Freising,2024-02-02,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50375,001236,Martin,Laura,1981-07-27,Bayern Logistik GmbH,2025-11-26,Pflichtvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50434,001271,Schwarz,Andreas,1996-03-25,Isar Bau AG,2025-04-11,Wunschvorsorge,Dr. med. Petra Lindner,keine Bedenken
+V50268,001170,Wagner,Chloé,1993-07-29,Bayern Logistik GmbH,2022-09-16,Pflichtvorsorge,Dr. med. Hakan Demir,keine Bedenken
+V50260,001166,Martin,Chloé,2005-07-05,Isar Bau AG,2026-09-11,Wunschvorsorge,Dr. med. Claire Vogt,keine Bedenken
+V50437,001273,Schmidt,Sabine,1964-05-22,Brauerei Ostend KG,2023-09-09,Eignungsuntersuchung,Dr. med. Claire Vogt,befristet keine Bedenken
+V50159,001096,Lehmann,Anna,2004-04-15,Alpen Pharma GmbH,2024-01-16,Eignungsuntersuchung,Dr. med. Petra Lindner,keine Bedenken

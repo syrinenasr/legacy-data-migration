@@ -1,0 +1,304 @@
+PersNr;Nachname;Vorname;Geburtsdatum;Geschlecht;Firma;Abteilung;Eintritt
+1177;Scholz;Katharina;;W;Alpen Pharma GmbH;Labor;18.08.2013
+1130;Nowak;Andreas;23.12.1979;M;Brauerei Ostend KG;Lager;10.12.2017
+1219;Werner;Paul;10.03.2001;M;Medtech Garching GmbH;Fuhrpark;06.10.2019
+1239;Rossi;Elif;14.12.1965;W;Brauerei Ostend KG;Lager;17.06.2010
+1185;Braun;Sabine;17.11.1969;W;Isar Bau AG;Verwaltung;23.08.2022
+1171;Popescu;Anna;24.01.1964;W;Alpen Pharma GmbH;Produktion;01.08.2011
+1162;Dubois;Ahmet;17.12.1963;M;Alpen Pharma GmbH;Technik;26.10.2020
+1114;Meier;Sabine;15.01.1999;W;Medtech Garching GmbH;Vertrieb;27.08.2020
+1258;Schulz;Jülide;18.10.1993;W;Bayern Logistik GmbH;Vertrieb;30.04.2024
+1125;Jung;Jürgen;28.05.1974;M;Medtech Garching GmbH;Vertrieb;04.04.2007
+1290;Schulze;Fatma;30.07.1998;W;Stadtwerke Freising;Technik;31.05.2019
+1223;Schmidt;Lea;05.04.1974;W;Medtech Garching GmbH;Vertrieb;02.09.2025
+1300;Schmidt;Christian;26.01.2000;M;Stadtwerke Freising;Technik;17.06.2018
+1041;Schulz;Sabine;26.03.1970;W;Alpen Pharma GmbH;Technik;09.08.2010
+1051;Richter;Zoë;16.02.1994;W;Alpen Pharma GmbH;Labor;30.01.2018
+1192;Huber;Sophie;20.01.1991;W;Bayern Logistik GmbH;Technik;11.10.2024
+1245;Lang;Andrea;04.11.1990;W;Medtech Garching GmbH;IT;29.11.2022
+1117;Dubois;Jana;27.02.1970;W;Brauerei Ostend KG;Labor;16.12.2012
+1146;Kaiser;Ursula;21.06.2005;W;Bayern Logistik GmbH;Technik;02.06.2025
+1036;Neumann;Jörg;31.02.1985;M;Isar Bau AG;Verwaltung;23.03.2021
+1158;Neumann;Ahmet;31.03.1977;M;Stadtwerke Freising;Vertrieb;28.05.2023
+1160;Köhler;Ursula;25.06.1977;W;Alpen Pharma GmbH;Fuhrpark;20.03.2015
+1257;Walter;Jörg;06.05.1968;M;Alpen Pharma GmbH;Vertrieb;15.09.2026
+1201;Wolf;Lena;20.04.1997;;Stadtwerke Freising;Labor;02.11.2016
+1264;Koch;Björn;17.04.1998;M;Isar Bau AG;Technik;12.10.2016
+1253;Möller;Klaus;17.09.1981;M;Stadtwerke Freising;Verwaltung;01.03.2013
+1183;Popescu;René;29.12.1990;M;Bayern Logistik GmbH;Vertrieb;05.09.2026
+1111;Peters;Elif;03.02.1965;W;Stadtwerke Freising;IT;14.04.2005
+1184;Schneider;Andrea;14.05.1978;W;Medtech Garching GmbH;Verwaltung;09.01.2007
+1027;Schmidt;Sarah;05.09.2003;W;Alpen Pharma GmbH;Vertrieb;08.01.2023
+1101;Schulz;Petra;25.02.1970;W;Bayern Logistik GmbH;Vertrieb;03.07.2013
+1200;Meyer;Zoë;08.07.1971;W;Medtech Garching GmbH;Produktion;19.02.2006
+1196;Öztürk;Ahmet;19.05.1991;M;Bayern Logistik GmbH;Technik;10.03.2023
+1096;Lehmann;Anna;15.04.2004;W;Alpen Pharma GmbH;Vertrieb;06.07.2026
+1167;Krüger;Jülide;27.01.1993;W;Brauerei Ostend KG;Lager;10.06.2018
+1252;Möller;Julia;19.08.1984;W;Medtech Garching GmbH;Verwaltung;17.11.2005
+1090;Jung;Jürgen;10.03.1982;M;Alpen Pharma GmbH;Labor;03.11.2023
+1006;Krüger;Katharina;22.12.1968;W;Isar Bau AG;IT;18.04.2007
+1281;Möller;Christian;25.01.1975;M;Brauerei Ostend KG;Produktion;16.10.2018
+1241;Jung;Jana;10.12.1971;W;Alpen Pharma GmbH;Verwaltung;18.09.2006
+1262;SCHWARZ;Stefan;09.10.1984;M;Stadtwerke Freising;Produktion;06.11.2019
+1283;Weber;Monika;29.05.1986;W;Stadtwerke Freising;Produktion;04.10.2013
+1256;Weiß;Zoë;05.04.2005;W;Stadtwerke Freising;Verwaltung;15.02.2025
+1040;Kaya;Sarah;25.02.1973;W;Isar Bau AG;Labor;11.01.2017
+1220;Mayer;Lisa;10.10.1977;w;Bayern Logistik GmbH;Labor;21.06.2008
+1231;Lang;Zoë;09.08.1988;W;Brauerei Ostend KG;Vertrieb;16.08.2007
+1109;Schmitt;Marie;30.05.1965;W;Stadtwerke Freising;Labor;15.04.2007
+1176;Weber;Klaus;26.05.2004;m;Alpen Pharma GmbH;Vertrieb;24.12.2025
+1050;Huber;Andreas;21.10.1980;M;Medtech Garching GmbH;IT;19.12.2025
+1108;Zimmermann;Stefan;17.12.1987;M;Bayern Logistik GmbH;Vertrieb;15.11.2018
+1131;Hoffmann;Christian;21.05.1998;M;Stadtwerke Freising;Vertrieb;04.05.2017
+1267; Popescu;Marie;02.07.1978;W;Medtech Garching GmbH;Technik;11.05.2015
+1157;Herrmann;Lena;17.03.1979;W;Isar Bau AG;Verwaltung;19.05.2024
+1113;Möller;Lena;15.07.1981;W;Isar Bau AG;Vertrieb;25.10.2018
+1228;Schäfer;Björn;26.03.1964;M;Medtech Garching GmbH;Lager;08.02.2011
+1187;Kaya;Lisa;28.06.1995;w;Alpen Pharma GmbH;Lager;29.12.2023
+1141;Meier;Jonas;22.05.1993;M;Brauerei Ostend KG;Vertrieb;11.08.2022
+1074;Schmitz;Jülide;10.12.1984;W;Bayern Logistik GmbH;Fuhrpark;05.03.2025
+1237;Martin;Tim;30.10.1987;M;Brauerei Ostend KG;Fuhrpark;26.09.2021
+1190;Lang;Zoë;05.10.1973;w;Stadtwerke Freising;Fuhrpark;13.06.2023
+1299;WEBER;Jörg;07.08.1990;m;Brauerei Ostend KG;IT;09.02.2020
+1047; Jung;Tim;25.07.1964;M;Bayern Logistik GmbH;Technik;12.04.2016
+1221;Klein;Sarah;15.09.1977;W;Stadtwerke Freising;IT;31.07.2007
+1163;Lange;Zoë;18.07.1997;W;Medtech Garching GmbH;Verwaltung;26.08.2026
+1076;Hartmann;Ahmet;20.02.1965;M;Medtech Garching GmbH;IT;23.12.2018
+1133;Krause;Petra;04.05.1975;W;Stadtwerke Freising;Fuhrpark;07.11.2011
+1191;Wagner;Zoë;27.06.1972;W;Brauerei Ostend KG;Produktion;24.11.2018
+1003;Meyer;Jan;08.06.1972;M;Stadtwerke Freising;Produktion;03.08.2017
+1091;Vogel;Monika;27.09.1983;w;Medtech Garching GmbH;Labor;28.02.2011
+1265;Hartmann;Zoë;12.04.1994;W;Isar Bau AG;Technik;21.12.2025
+1087;Fischer;Claudia;06.03.1973;w;Bayern Logistik GmbH;Technik;29.12.2007
+1261;Krüger;Jürgen;12.08.1970;M;Isar Bau AG;Verwaltung;23.06.2008
+1099;Weiß;Lea;14.09.1999;W;Brauerei Ostend KG;Verwaltung;05.09.2024
+1065;Peters;Stefan;12.11.1977;M;Stadtwerke Freising;Fuhrpark;03.12.2018
+1028;Wolf;Sven;23.06.2004;M;Bayern Logistik GmbH;Lager;30.07.2026
+1289;Bauer;Laura;27.06.1997;W;Isar Bau AG;Produktion;25.07.2022
+1197;Neumann;Laura;18.12.1992;W;Alpen Pharma GmbH;Labor;27.11.2020
+1292;Martin;René;21.11.1976;M;Alpen Pharma GmbH;Lager;06.12.2022
+1199;Fischer;Fatma;18.05.1974;W;Isar Bau AG;Lager;15.04.2026
+1175;Meier;Katharina;30.11.1991;w;Bayern Logistik GmbH;Technik;11.05.2016
+1214;Öztürk;Sophie;24.07.1980;W;Alpen Pharma GmbH;Technik;11.12.2013
+1001;Schmidt;Felix;26.12.1972;M;Isar Bau AG;Verwaltung;09.07.2021
+1007;Lange;Stefan;07.02.1978;m;Alpen Pharma GmbH;Vertrieb;07.02.2023
+1010;Schneider;Jörg;22.03.1972;M;Alpen Pharma GmbH;Lager;08.03.2024
+1140;Fischer;Markus;22.07.1997;M;Alpen Pharma GmbH;Vertrieb;27.05.2025
+1068;Yilmaz;Stefan;28.02.1979;M;Bayern Logistik GmbH;Technik;28.12.2009
+1008;Weiß;Klaus;20.01.1986;M;Bayern Logistik GmbH;Fuhrpark;08.10.2006
+1287;Rossi;Jörg;04.11.1982;M;Medtech Garching GmbH;Technik;04.03.2019
+1145;Lehmann;Uwe;24.03.1991;M;Brauerei Ostend KG;Vertrieb;18.04.2013
+1180;König;Jörg;29.11.1996;M;Medtech Garching GmbH;Produktion;18.01.2026
+1227;Weiß  ;Jana;05.11.1996;w;Stadtwerke Freising;Lager;09.01.2016
+1070;Peters;Jan;16.11.1979;M;Alpen Pharma Gmbh;Vertrieb;21.05.2024
+1103;Schröder;Julia;05.02.1983;W;Bayern Logistik GmbH;Produktion;09.05.2026
+1266;Hahn;Petra;30.06.1972;W;Stadtwerke Freising;Labor;11.12.2011
+1243;Wolf;Stefan;27.07.1968;M;Alpen Pharma GmbH;Labor;22.11.2008
+1046;Hoffmann;Marie;24.04.1975;W;Isar Bau AG;Produktion;28.12.2017
+1094;Weber;Ahmet;14.04.1980;M;Alpen Pharma GmbH;Technik;30.04.2014
+1022;Herrmann;Anna;07.07.1992;W;Medtech Garching GmbH;Lager;20.10.2025
+1059;Schulze;Ursula;07.04.1973;W;Bayern Logistik GmbH;Lager;25.03.2019
+1104;Klein  ;Chloé;29.01.1965;W;Medtech Garching GmbH;Produktion;01.12.2021
+1285;Hofmann;Andreas;20.06.1977;M;Isar Bau AG;Lager;22.04.2022
+1150;Martin;Monika;02.01.1999;W;Bayern Logistik GmbH;Technik;21.08.2021
+1203;Yilmaz;Björn;16.02.1962;M;Alpen Pharma GmbH;Verwaltung;01.12.2007
+1156;Schulze;Katharina;21.08.1980;W;Brauerei Ostend KG;Technik;20.06.2010
+1247;Yilmaz;Katharina;12.07.1988;W;Bayern Logistik GmbH;IT;27.11.2017
+1033;Krüger;Thomas;;m;Stadtwerke Freising;Labor;02.08.2019
+1044;Martin;Mehmet;25.06.2002;;Bayern Logistik GmbH;Verwaltung;24.09.2024
+1088;Peters;Monika;27.01.1987;W;Stadtwerke Freising;IT;19.05.2026
+1084;Wolf;Jürgen;03.06.1989;M;Bayern Logistik GmbH;Technik;18.09.2016
+1263;Öztürk;Jülide;18.11.1967;W;Stadtwerke Freising;Fuhrpark;17.06.2008
+1064;Schneider;Jonas;11.05.1978;M;Bayern Logistik GmbH;IT;17.09.2009
+1032;Krause;Monika;03.04.1982;W;Bayern Logistik GmbH;Labor;15.01.2010
+1216;Hartmann;Lena;22.10.1992;W;Brauerei Ostend KG;Lager;07.11.2012
+1149;Meier;Andreas;10.02.1976;M;Alpen Pharma GmbH;IT;08.08.2007
+1159;Schwarz;Jonas;27.07.1999;M;Stadtwerke Freising;Technik;27.03.2019
+1030;Herrmann;Lea;21.11.1973;W;Stadtwerke Freising;Fuhrpark;19.08.2026
+1043;Hahn;Lukas;17.06.1969;M;Brauerei Ostend KG;Technik;19.10.2015
+1212;Meier;Monika;27.02.1989;W;Brauerei Ostend KG;Lager;11.12.2024
+1020;Martin;Stefan;09.11.1968;M;Medtech Garching GmbH;Verwaltung;07.10.2022
+1255;Weber;Jana;29.03.1966;w;Stadtwerke Freising;Fuhrpark;17.05.2011
+1164;Schulz;Uwe;21.04.2005;M;Stadtwerke Freising;IT;12.11.2023
+1168;Braun  ;Chloé;29.03.1994;W;Brauerei Ostend KG;Produktion;01.02.2026
+1270;Fischer;Chloé;23.07.1983;W;Alpen Pharma GmbH;Lager;15.12.2020
+1254;Schwarz;Fatma;03.05.1980;W;Alpen Pharma GmbH;Produktion;14.09.2022
+1139;Köhler;Lukas;19.01.1991;M;Isar Bau AG;Vertrieb;29.03.2012
+1232;Schmitt;Björn;16.06.1964;M;Bayern Logistik GmbH;Labor;06.10.2011
+1034;Müller;Andreas;02.10.1993;m;Medtech Garching GmbH;Produktion;19.11.2016
+1005;Walter;Katharina;23.04.1998;W;Bayern Logistik GmbH;Verwaltung;20.02.2024
+1038;Peters;Ahmet;;M;Brauerei Ostend KG;Fuhrpark;23.06.2015
+1251; Schulze;Lena;17.12.2004;W;Bayern Logistik GmbH;Technik;16.07.2023
+1288;Kaya;Christian;30.10.1964;M;Medtech Garching GmbH;Technik;30.10.2005
+1205;Hofmann;Lukas;31.05.1988;M;Alpen Pharma GmbH;Produktion;24.04.2010
+1081;Krause;Zoë;03.08.1971;W;Stadtwerke Freising;Technik;21.10.2022
+1181;Vogel;Sophie;26.03.1989;W;Alpen Pharma GmbH;Labor;05.07.2021
+1246;Hoffmann;Petra;23.01.1965;W;Brauerei Ostend KG;Technik;01.03.2019
+1213;Dubois;René;14.03.1991;M;Stadtwerke Freising;Labor;05.11.2018
+1121;Meyer;Jonas;10.12.1971;M;Brauerei Ostend KG;Labor;14.11.2011
+1026;Hoffmann;Paul;15.03.1996;M;Isar Bau AG;Produktion;21.06.2021
+1147;Krüger;Jana;23.01.1992;W;Bayern Logistik Gmbh;Verwaltung;16.06.2017
+1128;Wagner;Anna;02.10.1987;W;Alpen Pharma GmbH;Technik;27.06.2016
+1132;Becker;Frank;16.04.1996;M;Brauerei Ostend KG;Labor;03.01.2026
+1093;Schulz;Christian;16.05.1972;m;Brauerei Ostend K.G.;Verwaltung;04.11.2020
+1067;Jung;Tim;04.02.1997;m;Brauerei Ostend KG;Labor;28.01.2021
+1079;Lang;Lea;11.08.1989;W;Stadtwerke Freising;Vertrieb;18.09.2016
+1295;Weiß;Ahmet;17.07.1965;M;Brauerei Ostend KG;Verwaltung;27.03.2017
+1137;Klein;Jonas;17.09.1993;M;Alpen Pharma GmbH;Technik;22.04.2013
+1259;FUCHS;Jana;24.06.1998;w;Isar Bau AG;Lager;22.09.2023
+1216;Hartmann;Lena;22.10.1992;W;Brauerei Ostend KG;Lager;07.11.2012
+1073;Schneider;Sarah;05.10.1988;W;Brauerei Ostend KG;IT;06.02.2023
+1242;Maier;Uwe;12.09.1970;M;Alpen Pharma GmbH;IT;25.04.2021
+1294; Schmid;Jürgen;24.06.1978;M;Stadtwerke Freising;Vertrieb;21.12.2022
+1272;Rossi;Ahmet;11.02.1966;M;Isar Bau AG;Technik;03.11.2024
+1102;Richter;Petra;30.08.1976;W;Alpen Pharma GmbH;Fuhrpark;30.03.2011
+1186;Maier;Monika;23.12.2002;W;Alpen Pharma GmbH;Verwaltung;10.11.2023
+1217;Meyer;Ahmet;;M;Medtech Garching GmbH;IT;18.03.2023
+1250;Krause;Sven;29.03.1991;M;Isar Bau AG;IT;22.10.2022
+1284;Schneider;Chloé;10.05.1979;W;Alpen Pharma GmbH;Vertrieb;06.10.2021
+1031;Köhler;Jan;00.00.0000;m;Alpen Pharma GmbH;Fuhrpark;21.07.2026
+1169;Wolf;René;13.09.1992;M;Alpen Pharma GmbH;Labor;22.09.2012
+1055;Hartmann;Jonas;28.01.1969;M;Brauerei Ostend KG;Vertrieb;20.09.2018
+1004;Möller;René;17.06.1993;M;Stadtwerke Freising;Fuhrpark;26.05.2016
+1240;Walter;Fatma;03.07.1985;W;Bayern Logistik GmbH;Fuhrpark;11.07.2024
+1086;Popescu;Stefan;01.12.1996;m;Brauerei Ostend KG;Labor;10.11.2018
+1054;Schulze;Felix;11.12.1967;m;Alpen Pharma GmbH;Lager;20.09.2024
+1123;Hofmann;Petra;25.02.1974;W;Alpen Pharma GmbH;Vertrieb;04.03.2010
+1056;Peters;Frank;07.06.1975;M;Medtech Garching GmbH;Lager;22.01.2026
+1282;Wolf;Andrea;08.09.1980;W;Isar Bau AG;Lager;28.09.2016
+1151;Bauer;Uwe;25.03.1978;M;Stadtwerke Freising;Technik;11.01.2019
+1278;Herrmann;Björn;;M;Brauerei Ostend KG;Lager;30.05.2022
+1019;Hartmann;Sophie;16.03.1968;W;Stadtwerke Freising;Technik;15.01.2007
+1011;Martin;Stefan;19.01.1979;M;Alpen Pharma GmbH;Technik;05.04.2019
+1224;Hofmann;Anna;20.02.1970;W;Isar Bau AG;Fuhrpark;25.07.2006
+1155;Rossi;Stefan;13.09.1982;M;Bayern Logistik GmbH;Verwaltung;06.03.2016
+1244;Hahn;René;19.05.1965;m;Isar Bau AG;Technik;29.05.2015
+1207;Krause;Elif;08.01.1985;W;Stadtwerke Freising;Lager;20.02.2015
+1298;Schneider;Elif;31.07.1989;W;Brauerei Ostend KG;Vertrieb;29.11.2021
+1014;Lange;Katharina;06.07.2003;W;Medtech Garching GmbH;Labor;08.05.2025
+1049;Lang;Lukas;11.02.1980;m;Bayern Logistik GmbH;Labor;26.12.2017
+1204;Kaya;Lea;07.12.1966;W;Medtech Garching GmbH;Produktion;16.12.2007
+1024;Meier;Thomas;;M;Medtech Garching GmbH;Vertrieb;04.08.2025
+1095;Richter;Ahmet;22.06.1979;M;Stadtwerke Freising;Produktion;20.03.2024
+1116;König;Jülide;22.12.1991;W;Brauerei Ostend KG;IT;14.08.2010
+1021;Mayer;Julia;06.04.1979;w;Brauerei Ostend KG;Technik;13.11.2016
+1166;Martin;Chloé;05.07.2005;W;Isar Bau AG;Lager;20.02.2026
+1085;MÖLLER;Mehmet;05.03.1984;M;Brauerei Ostend KG;Labor;23.04.2008
+1053;Müller;Klaus;12.11.1989;M;Stadtwerke Freising;Lager;04.07.2009
+1291;Hahn;René;29.07.1970;M;Alpen Pharma GmbH;IT;03.05.2024
+1063;Rossi;Paul;17.02.1988;M;Stadtwerke Freising;Verwaltung;08.10.2015
+1100;Schmitt;Sven;26.04.1987;M;Medtech Garching GmbH;Produktion;14.03.2007
+1268;Vogel;Fatma;23.07.1984;W;Stadtwerke Freising;Fuhrpark;03.09.2026
+1136;Werner;Klaus;03.12.1992;M;Stadtwerke Freising;Technik;14.06.2017
+1222;König;Sophie;18.03.1998;W;Brauerei Ostend KG;Produktion;15.01.2023
+1211;Weber;Christian;03.05.1974;M;Stadtwerke Freising;IT;18.07.2013
+1234;Müller;Jürgen;06.07.1995;M;Brauerei Ostend KG;Verwaltung;29.05.2016
+1144;Hahn;Jörg;06.11.1998;M;Alpen Pharma GmbH;Produktion;28.05.2025
+1015;Rossi;Laura;10.04.1972;W;Bayern Logistik GmbH;IT;31.12.2013
+1119;Maier;Jan;03.11.1965;m;Isar Bau AG;Fuhrpark;17.12.2015
+1286;Schulz;Laura;21.10.1977;W;Stadtwerke Freising;IT;01.04.2023
+1182;Huber;Felix;27.05.1992;M;Medtech Garching GmbH;Verwaltung;28.06.2024
+1208;Huber;Michael;16.08.1994;M;Medtech Garching GmbH;Vertrieb;24.11.2022
+1274;Meyer;Elif;27.01.1972;W;Bayern Logistik GmbH;IT;17.11.2025
+1062;Herrmann;Anna;07.01.1967;w;Bayern Logistik GmbH;Verwaltung;28.03.2017
+1122;Lehmann;Claudia;25.10.1985;W;Alpen Pharma GmbH;Fuhrpark;24.09.2021
+1138;Schröder;René;16.06.1988;M;Medtech Garching GmbH;Labor;28.12.2015
+1192;Huber;Sophie;20.01.1991;W;Bayern Logistik GmbH;Technik;11.10.2024
+1048;Fischer;Uwe;05.08.1965;M;Isar Bau AG;Lager;07.05.2018
+1275; Rossi;René;15.01.1977;M;Isar Bau AG;Verwaltung;10.11.2005
+1233;Vogel  ;Christian;12.04.1996;M;Alpen Pharma GmbH;Vertrieb;20.08.2021
+1039;Lang;René;27.12.1990;M;Bayern Logistik GmbH;Produktion;07.01.2018
+1105;Wolf;Jan;24.08.1999;m;Bayern Logistik GmbH;Verwaltung;27.04.2020
+1107;Vogel;Elif;12.07.1969;w;Stadtwerke Freising;Lager;12.06.2022
+1297;Mayer;Sabine;23.06.1969;W;Medtech Garching GmbH;Technik;19.11.2012
+1248;Zimmermann;Klaus;10.04.1982;M;Bayern Logistik GmbH;Produktion;09.04.2013
+1135;Schäfer;Lukas;18.10.1969;M;Stadtwerke Freising;Lager;06.07.2008
+1293;Schmitz;Fatma;06.05.1995;W;Brauerei Ostend KG;Fuhrpark;12.12.2020
+1098;Neumann;Ahmet;14.10.1983;M;Bayern Logistik GmbH;Fuhrpark;16.07.2012
+1172;Hartmann;Sabine;13.07.1968;W;Isar Bau AG;Fuhrpark;11.09.2017
+1165;Wagner;Monika;03.11.2002;W;Brauerei Ostend KG;Produktion;16.06.2022
+1089;Huber;Monika;21.02.1981;W;Stadtwerke Freising;Technik;14.02.2025
+1013;Mayer;René;04.09.1969;M;Stadtwerke Freising;Labor;31.08.2008
+1280;Weber;Sarah;14.07.1999;W;Brauerei Ostend KG;Produktion;14.08.2024
+1196;Öztürk;Ahmet;19.05.1991;M;Bayern Logistik GmbH;Technik;10.03.2023
+1110;Dubois;Zoë;07.12.1988;W;Bayern Logistik GmbH;Produktion;20.09.2014
+1174;Schmid;Sven;02.06.1968;M;Isar Bau AG;Technik;23.04.2019
+1161;Martin;Marie;30.12.2005;W;Medtech Garching GmbH;Labor;19.02.2026
+1045;Lange;Felix;25.07.2003;M;Brauerei Ostend KG;Vertrieb;08.12.2023
+1189;Meyer;Fatma;17.08.1962;W;Alpen Pharma GmbH;Lager;15.03.2015
+1226;Lange;Ahmet;08.05.1982;M;Alpen Pharma GmbH;Verwaltung;20.04.2013
+1152;Hahn;Laura;18.02.1971;W;Alpen Pharma GmbH;Verwaltung;22.10.2025
+1143;Mayer;Katharina;28.02.1963;W;Bayern Logistik GmbH;Labor;29.07.2026
+1016;Weber;Marie;17.12.2002;W;Stadtwerke Freising;IT;06.05.2023
+1071;Vogel;Felix;02.10.1977;M;Medtech Garching GmbH;Fuhrpark;29.03.2020
+1077;Peters  ;Sarah;15.04.1994;w;Alpen Pharma GmbH;Vertrieb;12.06.2021
+1269;Nowak;Jan;10.12.1997;M;Stadtwerke Freising;Verwaltung;23.09.2025
+1057;Schröder;Stefan;29.11.2001;M;Bayern Logistik GmbH;Verwaltung;17.12.2022
+1134;Huber;Stefan;04.07.2004;M;Isar Bau AG;Labor;27.12.2023
+1170;Wagner;Chloé;29.07.1993;W;Bayern Logistik GmbH;Technik;20.04.2015
+1037;Wolf;Ursula;23.03.1998;W;Brauerei Ostend KG;Labor;13.04.2017
+1260;Schulze;Elif;26.10.1962;W;Alpen Pharma GmbH;Vertrieb;16.01.2009
+1078;Schmitt;Lisa;14.11.1986;w;Isar Bau AG;Labor;07.06.2014
+1296;Braun;Sarah;04.08.1965;W;Alpen Pharma GmbH;Vertrieb;16.11.2011
+1083;Lang;Jonas;29.01.1972;m;Isar Bau AG;Verwaltung;20.07.2005
+1210;Schmid;Klaus;19.04.1965;M;Bayern Logistik Gmbh;IT;24.08.2018
+1173;Schäfer;Markus;17.07.1965;M;Stadtwerke Freising;Fuhrpark;25.11.2018
+1198;Wolf;Elif;16.06.1966;w;Medtech Garching GmbH;IT;19.03.2017
+1154;Zimmermann;Frank;13.08.1962;M;Stadtwerke Freising;Fuhrpark;03.02.2007
+1249;Weber;Chloé;07.10.2000;W;Bayern Logistik GmbH;Fuhrpark;15.12.2023
+1082;Peters;Andreas;24.09.1974;M;Stadtwerke Freising;IT;05.02.2007
+1148;Scholz;Ursula;06.12.1974;W;Medtech Garching GmbH;Fuhrpark;01.04.2023
+1188;Hoffmann;Lukas;01.08.2000;M;Medtech Garching GmbH;Fuhrpark;30.10.2024
+1235;Köhler;Sophie;10.06.1984;W;Stadtwerke Freising;IT;14.08.2006
+1209;Fischer;Jürgen;04.01.2000;m;Brauerei Ostend KG;Fuhrpark;14.09.2025
+1060; Rossi;Katharina;24.12.1963;w;Bayern Logistik GmbH;IT;19.04.2022
+1075;Schröder;Michael;17.10.1993;M;Brauerei Ostend KG;Produktion;15.06.2023
+1129;Krüger;Lea;23.04.2005;W;Bayern Logistik GmbH;Vertrieb;26.12.2025
+1072;Schmidt;Sarah;05.05.2001;W;Alpen Pharma GmbH;Verwaltung;07.11.2025
+1029;NOWAK;Julia;14.11.2005;w;Stadtwerke Freising;Verwaltung;02.08.2024
+1112;Nowak;Ursula;26.09.1966;W;Brauerei Ostend KG;IT;04.04.2019
+1120;Scholz;Jürgen;22.12.1990;M;Medtech Garching GmbH;Technik;10.01.2019
+1225;Jung;René;05.08.2005;M;Bayern Logistik GmbH;Lager;26.07.2026
+1206;Fischer;Lena;10.04.1995;W;Brauerei Ostend KG;Lager;12.09.2014
+1023;Vogel;Chloé;05.04.1977;W;Bayern Logistik GmbH;Vertrieb;02.10.2014
+1126;Schwarz;Lukas;10.03.1978;M;Isar Bau AG;Vertrieb;26.04.2005
+1025;Schulze;Stefan;18.01.2001;M;Medtech Garching GmbH;Vertrieb;19.03.2026
+1229;Peters  ;Sabine;15.10.1983;W;Stadtwerke Freising;Technik;16.04.2014
+1018;Jung;Frank;06.03.1986;M;Alpen Pharma GmbH;Fuhrpark;19.02.2025
+1052;Schulz;Zoë;15.12.1990;W;Alpen Pharma GmbH;Technik;18.01.2016
+1035;Popescu;Michael;24.07.2000;M;Alpen Pharma GmbH;Lager;28.04.2024
+1106;Lehmann  ;Jörg;18.02.1967;M;Stadtwerke Freising;Labor;07.06.2015
+1124;Weiß;Jan;26.02.1976;M;Bayern Logistik GmbH;Verwaltung;19.04.2009
+1009;Rossi;Chloé;29.09.1989;W;Alpen Pharma GmbH;Labor;17.07.2023
+1215;Weiß;Sarah;08.01.1976;w;Brauerei Ostend KG;IT;02.12.2019
+1017;Schmitt;Chloé;01.08.1982;;Isar Bau AG;Vertrieb;18.02.2008
+1058;Mayer;Marie;11.03.1994;W;Alpen Pharma GmbH;Labor;01.06.2026
+1097;Dubois;Sabine;22.02.1986;W;Medtech Garching GmbH;Labor;14.12.2015
+1142;Krause;Julia;29.10.1988;W;Bayern Logistik GmbH;Fuhrpark;19.04.2023
+1080;Zimmermann;Jonas;06.06.1971;M;Brauerei Ostend KG;IT;07.06.2015
+1178;Wagner;Sophie;09.02.1979;w;Stadtwerke Freising;IT;22.11.2017
+1236;Martin;Laura;27.07.1981;w;Bayern Logistik GmbH;Technik;30.08.2025
+1127;Neumann;Michael;14.09.2005;M;Bayern Logistik GmbH;Vertrieb;29.05.2024
+1118;Krüger;Katharina;28.06.2001;W;Stadtwerke Freising;Vertrieb;20.09.2025
+1195;Lange;Klaus;23.08.1978;M;Medtech Garching GmbH;Fuhrpark;05.03.2018
+1273;Schmidt;Sabine;22.05.1964;W;Brauerei Ostend KG;IT;16.04.2010
+1218;Herrmann;Michael;22.04.1988;M;Stadtwerke Freising;IT;01.05.2021
+1279;Wolf;Lisa;20.06.1967;W;Bayern Logistik GmbH;Labor;02.06.2014
+1238;Schwarz;Sarah;03.03.1980;W;Bayern Logistik GmbH;IT;08.11.2008
+1153;Krause;Ursula;13.06.1967;W;Bayern Logistik GmbH;Labor;02.12.2020
+1012;Schäfer;Elif;08.12.1977;W;Isar Bau AG;Vertrieb;28.09.2020
+1002;Lang;Frank;25.11.1965;M;Stadtwerke Freising;Fuhrpark;18.09.2005
+1115;Rossi;Andreas;06.07.1974;M;Brauerei Ostend KG;Labor;31.10.2021
+1066;Wolf;Markus;16.10.2005;m;Isar Bau AG;Fuhrpark;05.12.2023
+1271;Schwarz;Andreas;25.03.1996;;Isar Bau AG;Vertrieb;21.04.2024
+1202;Walter;Jan;22.06.1998;M;Isar Bau AG;IT;26.02.2025
+1276;Rossi;Ursula;23.03.1993;W;Isar Bau AG;Technik;13.04.2021
+1092;Weber;Lisa;08.07.1972;W;Alpen Pharma GmbH;IT;04.03.2012
+1061;Kaiser;Felix;01.04.1969;m;Medtech Garching GmbH;Technik;17.05.2017
+1179;Scholz;Lisa;26.12.1962;W;Medtech Garching GmbH;Fuhrpark;27.02.2011
+1069;Nowak;Klaus;07.09.1977;M;Alpen Pharma GmbH;Labor;01.01.2010
+1277;Popescu;Andreas;08.11.1962;M;Alpen Pharma GmbH;Labor;24.09.2023
+1042;Krause;Frank;24.05.1966;M;Bayern Logistik GmbH;Produktion;26.09.2026
+1193;Fuchs;Sabine;27.03.1967;W;Isar Bau AG;Produktion;23.03.2026
+1194;Zimmermann;Jürgen;18.03.1967;m;Bayern Logistik GmbH;Labor;25.11.2024
+1230;Richter;Monika;08.02.1967;W;Alpen Pharma GmbH;Fuhrpark;28.06.2007

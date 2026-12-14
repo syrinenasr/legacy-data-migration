@@ -70,4 +70,4 @@ def clean_system_b(df):
 
 
 def main() -> None:
-    raise NotImplementedError("Start with step 1 in EXERCISE.md.")
+    raise NotImplementedError("Steps 4-6 are not done yet. Run notebooks/01-explore.ipynb to see steps 1-3.")

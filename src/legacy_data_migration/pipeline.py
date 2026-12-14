@@ -37,6 +37,36 @@ def map_system_b(df):
 
 #STEP 3
 
+COMPANY_NAMES= {
+    "Bayern Logistik Gmbh": "Bayern Logistik GmbH",
+    "Alpen Pharma Gmbh": "Alpen Pharma GmbH",
+    "Brauerei Ostend K.G.": "Brauerei Ostend KG",
+}
+
+def clean_text(s):
+    return s.str.strip().str.title()
+
+def clean_system_a(df):
+    df = df.copy()
+    df["source_ref"] = df["source_ref"].astype("Int64")
+    df["last_name"] = clean_text(df["last_name"])
+    df["first_name"] = clean_text(df["first_name"])
+    df["sex"] = df["sex"].str.strip().str.upper()
+    df["company_name"] = df["company_name"].str.strip().replace(COMPANY_NAMES)
+    df["birth_date"] = pd.to_datetime(df["birth_date"], format="%d.%m.%Y", errors="coerce")
+    df["hire_date"] = pd.to_datetime(df["hire_date"], format="%d.%m.%Y", errors="coerce")
+    return df
+
+
+def clean_system_b(df):
+    df = df.copy()
+    df["last_name"] = clean_text(df["last_name"])
+    df["first_name"] = clean_text(df["first_name"])
+    df["company_name"] = df["company_name"].str.strip().replace(COMPANY_NAMES)
+    df["visit_type"] = clean_text(df["visit_type"])
+    df["birth_date"] = pd.to_datetime(df["birth_date"], format="%Y-%m-%d", errors="coerce")
+    df["visit_date"] = pd.to_datetime(df["visit_date"], format="%Y-%m-%d", errors="coerce")
+    return df
 
 
 def main() -> None:
